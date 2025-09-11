@@ -1,9 +1,12 @@
 import { motion, useScroll, AnimatePresence } from "motion/react";
 import { useState, useRef, useEffect } from "react";
 import { introductionData } from "../data/introduction-data";
-import clsx from "clsx";
+import AboutStudio from "../containers/AboutStudio";
+import CreativeWorks from "../containers/CreativeWorks";
+import clsxm from "../lib/clsxm";
 
 function Home() {
+  const [background, setBakcground] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
   const currentSection = introductionData[currentIndex];
 
@@ -65,7 +68,8 @@ function Home() {
 
       // Calculate target scroll position based on section index
       // Each section represents 1/3 of the 300vh (100vh each)
-      const sectionHeight = sectionElement.offsetHeight / introductionData.length;
+      const sectionHeight =
+        sectionElement.offsetHeight / introductionData.length;
       const targetScrollY = sectionTop + sectionIndex * sectionHeight;
 
       window.scrollTo({
@@ -75,7 +79,12 @@ function Home() {
     }
   };
   return (
-    <div>
+    <div
+      className={clsxm(
+        "duration-200 transition-colors",
+        background ? "bg-primary-brown" : "bg-primary-beige"
+      )}
+    >
       {/* hero section */}
       <div className="w-full">
         <div className="w-full min-h-screen bg-[url('/images/hero.webp')] bg-cover bg-center flex flex-col items-center justify-end relative">
@@ -119,8 +128,8 @@ function Home() {
       </div>
 
       {/* introduction section */}
-      <div className="w-full h-[300vh]" ref={introSectionRef}>
-        <div className="w-full h-screen sticky top-0 left-0 right-0 bg-[url('/images/introduction.webp')] bg-cover bg-center flex flex-col items-center justify-between">
+      <div className="w-full" ref={introSectionRef}>
+        <div className="w-full min-h-screen bg-[url('/public/images/introduction.png')] bg-cover bg-center flex flex-col items-center justify-between relative">
           <div></div>
           <AnimatePresence mode="wait">
             <motion.div
@@ -148,7 +157,7 @@ function Home() {
             <button
               onClick={handlePrev}
               disabled={currentIndex === 0}
-              className={clsx(
+              className={clsxm(
                 "flex gap-x-4 w-[128px] items-center justify-between border border-yellow-warm-700 rounded-full h-[31px] px-4",
                 currentIndex === 0
                   ? "opacity-30 cursor-not-allowed"
@@ -161,7 +170,7 @@ function Home() {
             <button
               onClick={handleNext}
               disabled={currentIndex === introductionData.length - 1}
-              className={clsx(
+              className={clsxm(
                 "flex gap-x-4 w-[128px] items-center justify-between border border-yellow-warm-700 rounded-full h-[31px] px-4",
                 currentIndex === introductionData.length - 1
                   ? "opacity-30 cursor-not-allowed"
@@ -178,6 +187,14 @@ function Home() {
           </div>
         </div>
       </div>
+
+      {/* About Anith Studio section */}
+      <AboutStudio />
+
+      {/* Our Creative Works */}
+      <CreativeWorks setBg={setBakcground} />
+
+      <div className="min-h-screen"></div>
     </div>
   );
 }
