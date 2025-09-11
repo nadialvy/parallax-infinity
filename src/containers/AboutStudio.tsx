@@ -42,14 +42,14 @@ export default function AboutStudio() {
         <h3 className="font-family-helvetica font-semibold text-yellow-warm-900 text-2xl md:text-4xl">
           Anith Design Studio
         </h3>
-        <p className="text-yellow-warm-900/50 font-medium text-lg md:text-xl">
+        <p className="text-yellow-warm-900/50 font-family-inter text-lg md:text-xl">
           We craft interiors that blend timeless elegance with modern
           functionality, creating spaces that feel personal, refined, and
           enduring.
         </p>
 
         <div className="bg-[#f9f5ef]">
-          <ul className="list-disc list-inside space-y-2 text-yellow-warm-900/50 font-medium text-lg md:text-xl">
+          <ul className="list-disc list-inside space-y-2 font-family-inter text-yellow-warm-900/50 text-lg md:text-xl">
             <li>Thoughtful, Client-Centered Design</li>
             <li>Precision In Every Detail</li>
             <li>Spaces That Inspire And Last</li>
