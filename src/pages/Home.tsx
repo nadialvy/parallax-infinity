@@ -1,12 +1,13 @@
 import { motion, useScroll, AnimatePresence } from "motion/react";
 import { useState, useRef, useEffect } from "react";
 import { introductionData } from "../data/introduction-data";
+import clsx from "clsx";
 import AboutStudio from "../containers/AboutStudio";
 import CreativeWorks from "../containers/CreativeWorks";
 import clsxm from "../lib/clsxm";
 
 function Home() {
-  const [background, setBakcground] = useState(false);
+  const [background, setBackground] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
   const currentSection = introductionData[currentIndex];
 
@@ -128,8 +129,8 @@ function Home() {
       </div>
 
       {/* introduction section */}
-      <div className="w-full" ref={introSectionRef}>
-        <div className="w-full min-h-screen bg-[url('/public/images/introduction.png')] bg-cover bg-center flex flex-col items-center justify-between relative">
+      <div className="w-full h-[300vh]" ref={introSectionRef}>
+        <div className="w-full h-screen sticky top-0 left-0 right-0 bg-[url('/images/introduction.webp')] bg-cover bg-center flex flex-col items-center justify-between">
           <div></div>
           <AnimatePresence mode="wait">
             <motion.div
@@ -157,7 +158,7 @@ function Home() {
             <button
               onClick={handlePrev}
               disabled={currentIndex === 0}
-              className={clsxm(
+              className={clsx(
                 "flex gap-x-4 w-[128px] items-center justify-between border border-yellow-warm-700 rounded-full h-[31px] px-4",
                 currentIndex === 0
                   ? "opacity-30 cursor-not-allowed"
@@ -170,7 +171,7 @@ function Home() {
             <button
               onClick={handleNext}
               disabled={currentIndex === introductionData.length - 1}
-              className={clsxm(
+              className={clsx(
                 "flex gap-x-4 w-[128px] items-center justify-between border border-yellow-warm-700 rounded-full h-[31px] px-4",
                 currentIndex === introductionData.length - 1
                   ? "opacity-30 cursor-not-allowed"
@@ -187,12 +188,11 @@ function Home() {
           </div>
         </div>
       </div>
-
       {/* About Anith Studio section */}
       <AboutStudio />
 
       {/* Our Creative Works */}
-      <CreativeWorks setBg={setBakcground} />
+      <CreativeWorks setBg={setBackground} />
 
       <div className="min-h-screen"></div>
     </div>
