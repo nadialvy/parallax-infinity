@@ -77,7 +77,7 @@ export default function Introduction() {
 
   return (
     <div className="w-full h-[300vh]" ref={introSectionRef}>
-      <div className="w-full h-screen sticky top-0 left-0 right-0 bg-[url('/images/introduction.webp')] bg-cover bg-center flex flex-col items-center justify-between">
+      <div className="w-full px-4 lg:px-0 h-screen sticky top-0 left-0 right-0 bg-[url('/images/introduction.webp')] bg-cover bg-center flex flex-col items-center justify-between">
         <div></div>
         <AnimatePresence mode="wait">
           <motion.div
@@ -88,14 +88,14 @@ export default function Introduction() {
             exit={{ opacity: 0, y: -30 }}
             transition={{ duration: 0.5, ease: "easeInOut" }}
           >
-            <p className="font-light text-[20px] font-family-inter text-yellow-warm-700">
+            <p className="font-light text-[12px] lg:text-[20px] font-family-inter text-yellow-warm-700">
               {currentSection.number}
             </p>
             <div>
-              <p className="font-light text-[20px] font-family-inter text-yellow-warm-700">
+              <p className="font-light text-[12px] lg:text-[20px] font-family-inter text-yellow-warm-700">
                 {currentSection.title}
               </p>
-              <p className="font-family-inter font-light mt-4 text-5xl text-yellow-warm-900">
+              <p className="font-family-inter font-light mt-4 text-[30px] lg:text-5xl text-yellow-warm-900">
                 {currentSection.description}
               </p>
             </div>

@@ -4,6 +4,7 @@ import CreativeWorks from "../containers/CreativeWorks";
 import clsxm from "../lib/clsxm";
 import Introduction from "../containers/Introduction";
 import Hero from "../containers/Hero";
+import HeroCreativeProcess from "../containers/HeroCreativeProcess";
 
 function Home() {
   const [background, setBackground] = useState(false);
@@ -27,6 +28,7 @@ function Home() {
       {/* Our Creative Works */}
       <CreativeWorks setBg={setBackground} />
 
+      <HeroCreativeProcess />
       <div className="min-h-screen"></div>
     </div>
   );
