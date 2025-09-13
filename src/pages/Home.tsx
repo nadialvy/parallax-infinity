@@ -5,6 +5,7 @@ import clsxm from "../lib/clsxm";
 import Introduction from "../containers/Introduction";
 import Hero from "../containers/Hero";
 import HeroCreativeProcess from "../containers/HeroCreativeProcess";
+import FAQ from "../containers/FAQ";
 
 function Home() {
   const [background, setBackground] = useState(false);
@@ -16,19 +17,13 @@ function Home() {
         background ? "bg-primary-brown" : "bg-primary-beige"
       )}
     >
-      {/* hero section */}
       <Hero />
-
-      {/* introduction section */}
       <Introduction />
-
-      {/* About Anith Studio section */}
       <AboutStudio />
-
-      {/* Our Creative Works */}
       <CreativeWorks setBg={setBackground} />
-
       <HeroCreativeProcess />
+      <FAQ />
+
       <div className="min-h-screen"></div>
     </div>
   );

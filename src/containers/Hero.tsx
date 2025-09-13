@@ -3,9 +3,10 @@ import { motion } from "motion/react";
 export default function Hero() {
   return (
     <div className="w-full">
-      <div className="w-full min-h-screen bg-[url('/images/hero.webp')] bg-cover bg-center flex flex-col items-center justify-end relative">
+      <div className="w-full min-h-screen bg-[url('/images/hero.webp')] bg-cover bg-center flex flex-col items-center md:justify-end justify-between relative">
         {/* Dark overlay */}
         <div className="absolute inset-0 bg-black/40"></div>
+        <div className="md:hidden"></div>
 
         {/* Content */}
         <div className="w-full px-4 lg:px-12 relative z-10">
