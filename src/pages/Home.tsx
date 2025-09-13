@@ -6,6 +6,7 @@ import Introduction from "../containers/Introduction";
 import Hero from "../containers/Hero";
 import HeroCreativeProcess from "../containers/HeroCreativeProcess";
 import FAQ from "../containers/FAQ";
+import CommercialInterrior from "../containers/CommercialInterrior";
 
 function Home() {
   const [background, setBackground] = useState(false);
@@ -23,6 +24,7 @@ function Home() {
       <CreativeWorks setBg={setBackground} />
       <HeroCreativeProcess />
       <FAQ />
+      <CommercialInterrior />
 
       <div className="min-h-screen"></div>
     </div>

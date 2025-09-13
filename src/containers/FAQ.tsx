@@ -58,7 +58,11 @@ export default function FAQ() {
         </div>
       </div>
       <div className="hidden lg:block lg:w-2/6">
-        <img src="/images/faq.webp" alt="faq" className="w-[95%]" />
+        <img
+          src="/images/faq.webp"
+          alt="faq"
+          className="w-[85%] mb-12 ml-auto"
+        />
       </div>
     </div>
   );
