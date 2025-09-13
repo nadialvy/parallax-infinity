@@ -24,7 +24,6 @@ export default function CommercialInterrior() {
         }}
       >
         <div className="flex">{logos}</div>
-        <div className="flex">{logos}</div>
       </motion.div>
 
       <div className="w-full h-screen mt-20 px-4 flex items-center justify-center relative">
