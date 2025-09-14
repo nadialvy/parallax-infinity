@@ -20,7 +20,7 @@ export default function CreativeWorks({
       {
         opacity: 1,
         x: -1000,
-        duration: 5,
+        duration: 3,
         scrollTrigger: {
           trigger: el,
           start: "top 95%",
@@ -36,12 +36,13 @@ export default function CreativeWorks({
             }
           },
         },
+        ease: "sine.inOut",
       }
     );
   }, []);
 
   return (
-    <section className="text-center py-0 xl:py-16 2xl:py-20 overflow-hidden">
+    <section className="text-center py-8 xl:py-16 2xl:py-20 overflow-hidden">
       <h1
         className={clsxm(
           "font-semibold  text-5xl lg:text-9xl duration-200 transition-colors whitespace-nowrap",

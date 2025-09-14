@@ -7,6 +7,7 @@ import Hero from "../containers/Hero";
 import HeroCreativeProcess from "../containers/HeroCreativeProcess";
 import FAQ from "../containers/FAQ";
 import CommercialInterrior from "../containers/CommercialInterrior";
+import OurWorks from "../containers/OurWorks";
 
 function Home() {
   const [background, setBackground] = useState(false);
@@ -22,6 +23,7 @@ function Home() {
       <Introduction />
       <AboutStudio />
       <CreativeWorks setBg={setBackground} />
+      <OurWorks />
       <HeroCreativeProcess />
       <FAQ />
       <CommercialInterrior />

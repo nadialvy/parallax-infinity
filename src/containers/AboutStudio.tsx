@@ -7,7 +7,7 @@ export default function AboutStudio() {
   const divRef = useRef(null);
 
   useGSAP(() => {
-    [imageRef.current, divRef.current].forEach((el) => {
+    [imageRef.current, divRef.current].forEach((el, i) => {
       gsap.fromTo(
         el,
         {
@@ -17,8 +17,8 @@ export default function AboutStudio() {
         {
           y: "0px",
           opacity: 1,
-          duration: 0.5,
-          ease: "power1.in",
+          duration: i + 1,
+          ease: "back.inOut(3)",
           scrollTrigger: {
             trigger: el,
             start: "30% 90%",
@@ -48,7 +48,7 @@ export default function AboutStudio() {
           enduring.
         </p>
 
-        <div className="bg-[#f9f5ef]">
+        <div className="">
           <ul className="list-disc list-inside space-y-2 font-family-inter text-yellow-warm-900/50 text-lg md:text-xl">
             <li>Thoughtful, Client-Centered Design</li>
             <li>Precision In Every Detail</li>
