@@ -8,6 +8,7 @@ import HeroCreativeProcess from "../containers/HeroCreativeProcess";
 import FAQ from "../containers/FAQ";
 import CommercialInterrior from "../containers/CommercialInterrior";
 import OurWorks from "../containers/OurWorks";
+import WhatsNew from "../containers/WhatsNew";
 
 function Home() {
   const [background, setBackground] = useState(false);
@@ -27,8 +28,9 @@ function Home() {
       <HeroCreativeProcess />
       <FAQ />
       <CommercialInterrior />
+      <WhatsNew />
 
-      <div className="min-h-screen"></div>
+      <div className="min-h-screen bg-primary-beige"></div>
     </div>
   );
 }

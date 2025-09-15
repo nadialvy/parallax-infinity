@@ -10,23 +10,26 @@ const faqData = [
   {
     id: 2,
     question: "How long does it usually take to complete a project?",
-    answer: "Answer no 2.",
+    answer:
+      "The timeline varies depending on the scope and complexity of the project. Smaller projects may take a few weeks, while larger renovations or full interior transformations can take several months. During our initial consultation, we will provide an estimated schedule tailored to your project and keep you updated every step of the way.",
   },
   {
     id: 3,
     question: "Do we provide customized design solutions?",
-    answer: "Answer no 3.",
+    answer:
+      "Yes, absolutely. Every project we handle is unique and tailored to the client’s lifestyle, preferences, and needs. From concept development to final execution, we ensure that each design reflects your personal style while maintaining functionality and timeless aesthetics.",
   },
   {
     id: 4,
     question: "Can we integrate existing furniture into a new design?",
-    answer: "Answer no 4.",
+    answer:
+      "Of course. We believe in blending the old with the new to create a harmonious design. If you have cherished or valuable pieces, we can thoughtfully incorporate them into the new layout and style, ensuring they enhance the overall look while keeping the design cohesive.",
   },
   {
     id: 5,
     question: "What is our process for starting a project?",
     answer:
-      "We work on a diverse range of interior design projects, including private residences, apartments, offices, retail spaces, and hospitality venues. Each project is tailored to reflect the client's vision while maintaining our signature balance of comfort, functionality, and timeless elegance.",
+      "We begin with an initial consultation to understand your vision, needs, and budget. Next, our team develops a design concept and presents mood boards, layouts, and material suggestions. Once approved, we move to detailed planning and execution, managing every aspect of the project until completion. Throughout the process, we maintain close communication to ensure your expectations are met and exceeded.",
   },
 ];
 
