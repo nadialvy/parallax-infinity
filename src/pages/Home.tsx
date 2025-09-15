@@ -9,6 +9,7 @@ import FAQ from "../containers/FAQ";
 import CommercialInterrior from "../containers/CommercialInterrior";
 import OurWorks from "../containers/OurWorks";
 import WhatsNew from "../containers/WhatsNew";
+import Form from "../containers/Form";
 
 function Home() {
   const [background, setBackground] = useState(false);
@@ -29,6 +30,7 @@ function Home() {
       <FAQ />
       <CommercialInterrior />
       <WhatsNew />
+      <Form />
 
       <div className="min-h-screen bg-primary-beige"></div>
     </div>
