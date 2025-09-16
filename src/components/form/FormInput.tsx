@@ -20,11 +20,11 @@ export default function FormInput({
   rows = 4,
 }: FormInputProps) {
   const baseClasses =
-    "w-full px-6 font-light border bg-primary-beige/5 border-white/30 rounded-xl text-white placeholder:text-white/50 focus:border-white/60 focus:outline-none transition-colors duration-200 font-family-inter";
+    "w-full px-6 font-light border bg-white/10 border-white/80 rounded-xl text-white placeholder:text-white/90 focus:border-white/90 focus:outline-none transition-colors duration-200 font-family-inter";
 
   return (
     <div className="w-full">
-      <label className="block text-white text-[26px]/8 font-regular mb-4 uppercase">
+      <label className="block text-white text-[16px] lg:text-[26px]/8 font-regular mb-4 uppercase">
         {label}
         {required && <span className="text-white ml-1">*</span>}
       </label>
@@ -43,7 +43,7 @@ export default function FormInput({
           value={value}
           onChange={(e) => onChange(e.target.value)}
           placeholder={placeholder}
-          className={`${baseClasses} py-6`}
+          className={`${baseClasses} py-4 lg:py-6`}
         />
       )}
 

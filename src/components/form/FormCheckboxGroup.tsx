@@ -23,7 +23,7 @@ export default function FormCheckboxGroup({
 
   return (
     <div className="w-full">
-      <label className="block text-white uppercase text-[26px]/8 mb-6">
+      <label className="block text-white uppercase text-[16px] lg:text-[26px]/8 mb-6">
         {label}
         {required && <span className="text-white ml-1">*</span>}
       </label>
@@ -39,10 +39,10 @@ export default function FormCheckboxGroup({
                 className="sr-only"
               />
               <div
-                className={`w-5 h-5 border-2 transition-all duration-200 ${
+                className={`w-6 lg:w-5 h-6 lg:h-5 border-[1px] transition-all duration-200 ${
                   selectedValues.includes(option)
                     ? "bg-white border-white"
-                    : "bg-transparent border-white/40 group-hover:border-white/60"
+                    : "bg-transparent border-white/90 group-hover:border-white"
                 }`}
               >
                 {selectedValues.includes(option) && (
@@ -50,7 +50,7 @@ export default function FormCheckboxGroup({
                 )}
               </div>
             </div>
-            <span className="ml-4 text-white/80 group-hover:text-white transition-colors duration-200 font-family-inter text-[18px] font-light">
+            <span className="ml-4 text-white/80 group-hover:text-white transition-colors duration-200 font-family-inter text-[16px] lg:text-[18px] font-light">
               {option}
             </span>
           </label>

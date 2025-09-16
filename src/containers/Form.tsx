@@ -163,15 +163,15 @@ export default function Form() {
 
   return (
     <div className="bg-primary-brown flex flex-col items-start min-h-screen w-full">
-      <div className="flex items-center py-12 px-6 justify-between w-full">
-        <h2 className="max-w-[600px] capitalize font-regular w-1/2 text-7xl/18 text-white">
+      <div className="flex items-center lg:py-12 px-6 justify-between w-full">
+        <h2 className="max-w-[600px] max-lg:-mt-12 capitalize font-regular w-full lg:w-1/2 text-[44px]/12 lg:text-7xl/18 text-white">
           Fill in the form below and we’ll get back to you within 24h
         </h2>
-        <img src="/images/sofa.webp" alt="sofa" className="w-[500px]" />
+        <img src="/images/sofa.webp" alt="sofa" className="hidden lg:block lg:w-[500px]" />
       </div>
       {/* form */}
       <div className="w-full mx-auto px-6 object-left">
-        <div className="max-w-[60%]">
+        <div className="w-full lg:max-w-[60%]">
           <form onSubmit={handleSubmit}>
             <FormBuilder
               items={formFields}
