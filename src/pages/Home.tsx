@@ -10,30 +10,33 @@ import CommercialInterrior from "../containers/CommercialInterrior";
 import OurWorks from "../containers/OurWorks";
 import WhatsNew from "../containers/WhatsNew";
 import Form from "../containers/Form";
+import SmoothScrolling from "../components/SmoothScrolling";
 
 function Home() {
   const [background, setBackground] = useState(false);
 
   return (
-    <div
-      className={clsxm(
-        "duration-200 transition-colors",
-        background ? "bg-primary-brown" : "bg-primary-beige"
-      )}
-    >
-      <Hero />
-      <Introduction />
-      <AboutStudio />
-      <CreativeWorks setBg={setBackground} />
-      <OurWorks />
-      <HeroCreativeProcess />
-      <FAQ />
-      <CommercialInterrior />
-      <WhatsNew />
-      <Form />
+    <SmoothScrolling>
+      <div
+        className={clsxm(
+          "duration-200 transition-colors",
+          background ? "bg-primary-brown" : "bg-primary-beige"
+        )}
+      >
+        <Hero />
+        <Introduction />
+        <AboutStudio />
+        <CreativeWorks setBg={setBackground} />
+        <OurWorks />
+        <HeroCreativeProcess />
+        <FAQ />
+        <CommercialInterrior />
+        <WhatsNew />
+        <Form />
 
-      <div className="min-h-screen bg-primary-beige"></div>
-    </div>
+        <div className="min-h-screen bg-primary-beige"></div>
+      </div>
+    </SmoothScrolling>
   );
 }
 
