@@ -36,3 +36,73 @@ html {
   -ms-overflow-style: none; /* IE dan Edge */
   scrollbar-width: none; /* Firefox */
 }
+
+#images {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+  cursor: grab;
+}
+
+.dragging #images {
+  cursor: grabbing;
+}
+
+#images .item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform;
+  white-space: normal;
+}
+
+#images .item-wrapper {
+  will-change: transform;
+}
+
+#images .item-image {
+  overflow: hidden;
+}
+
+#images .item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  will-change: transform;
+}
+
+#images .item small {
+  width: 100%;
+  display: block;
+  font-size: 0.8rem;
+  line-height: 1.25;
+  margin-top: 0.75rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+#images .item small.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Simple fallback styles for text animation */
+#images .item small .line-mask {
+  overflow: hidden;
+  transition: transform 2s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+#images .item small .line {
+  transition: transform 2s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+#images .item small:not(.visible) .line-mask {
+  transform: translateY(100%);
+}
+
+#images .item small:not(.visible) .line {
+  transform: translateY(110%);
+}

@@ -11,9 +11,9 @@ import OurWorks from "../containers/OurWorks";
 import WhatsNew from "../containers/WhatsNew";
 import Form from "../containers/Form";
 import SmoothScrolling from "../components/SmoothScrolling";
-import Footer from "../containers/Footer";
 import OurAchievement from "../containers/OurAchievements";
 import CreativeProcess from "../containers/CreativeProcess";
+import ParallaxGrid from "../containers/ParallaxGrid";
 
 function Home() {
   const [background, setBackground] = useState(false);
@@ -38,7 +38,7 @@ function Home() {
         <CommercialInterrior />
         <WhatsNew />
         <Form />
-        <Footer />
+        <ParallaxGrid />
 
         {/* <div className="min-h-screen bg-primary-beige"></div> */}
       </div>
