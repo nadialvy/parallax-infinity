@@ -1,8 +1,9 @@
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { useRef } from "react";
+import clsxm from "../lib/clsxm";
 
-export default function AboutStudio() {
+export default function AboutStudio({ bg }: { bg: boolean }) {
   const imageRef = useRef(null);
   const divRef = useRef(null);
 
@@ -39,10 +40,20 @@ export default function AboutStudio() {
       />
 
       <div className="space-y-2" ref={divRef}>
-        <h3 className="font-family-helvetica font-semibold text-yellow-warm-900 text-2xl md:text-4xl">
+        <h3
+          className={clsxm(
+            "font-family-helvetica font-semibold text-2xl md:text-4xl",
+            bg ? "text-primary-beige" : "text-primary-brown"
+          )}
+        >
           Anith Design Studio
         </h3>
-        <p className="text-yellow-warm-900/50 font-family-inter text-lg md:text-xl">
+        <p
+          className={clsxm(
+            "font-family-inter text-lg md:text-xl",
+            bg ? "text-primary-beige" : "text-yellow-warm-900/50"
+          )}
+        >
           We craft interiors that blend timeless elegance with modern
           functionality, creating spaces that feel personal, refined, and
           enduring.

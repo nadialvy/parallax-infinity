@@ -42,16 +42,16 @@ export default function OurWorks({ bg }: { bg: boolean }) {
               }}
             >
               <div
-                className="w-full z-20 relative h-[50vh] max-md:hidden"
+                className="w-full z-20 relative h-[50vh] lg:h-[40vh] xl:h-[50vh] max-md:hidden"
                 style={{
                   backgroundImage: `url("${content.imageDesktop}")`,
                 }}
               />
 
               {/* content container */}
-              <div className="px-4 lg:px-6 flex flex-col justify-between max-md:h-screen py-4 ">
+              <div className="px-4 lg:px-6 flex flex-col justify-between max-md:h-screen py-4 h-[50vh] lg:h-[60vh] xl:h-[50vh]">
                 {/* title description */}
-                <div className="max-lg:flex-col justify-start lg:justify-between items-start lg:flex-row flex">
+                <div className="max-lg:flex-col justify-start lg:justify-between items-start lg:flex-row flex space-x-6">
                   <h1 className="md:text-7xl max-lg:text-3xl max-md:w-[50%] ">
                     {content.title}
                   </h1>

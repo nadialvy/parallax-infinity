@@ -28,7 +28,7 @@ function Home() {
       >
         <Hero />
         <Introduction />
-        <AboutStudio />
+        <AboutStudio bg={background} />
         <CreativeWorks setBg={setBackground} />
         <OurWorks bg={background} />
         <OurAchievement setBg={setBackground} />
@@ -40,7 +40,7 @@ function Home() {
         <Form />
         <Footer />
 
-        <div className="min-h-screen bg-primary-beige"></div>
+        {/* <div className="min-h-screen bg-primary-beige"></div> */}
       </div>
     </SmoothScrolling>
   );

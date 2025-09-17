@@ -41,12 +41,12 @@ export default function Footer() {
       </div>
       <div className="grid grid-cols-3 lg:grid-cols-5 w-full gap-x-4 mt-6 justify-between items-center">
         <img
-          src="/images/work/desktop/serenity-desktop.png"
+          src="/images/work/desktop/serenity-desktop.webp"
           alt="serenity"
           className="h-32 w-full object-cover"
         />
         <img
-          src="/images/work/desktop/lume-desktop.png"
+          src="/images/work/desktop/lume-desktop.webp"
           alt="lume"
           className="h-32 w-full object-cover"
         />
@@ -56,12 +56,12 @@ export default function Footer() {
           className="h-32 w-full object-cover"
         />
         <img
-          src="/images/work/desktop/elysian-desktop.png"
+          src="/images/work/desktop/elysian-desktop.webp"
           alt="elysian"
           className="h-32 max-lg:hidden w-full object-cover"
         />
         <img
-          src="/images/work/desktop/noir-desktop.png"
+          src="/images/work/desktop/noir-desktop.webp"
           alt="noir"
           className="h-32 max-lg:hidden w-full object-cover"
         />
