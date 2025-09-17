@@ -14,7 +14,7 @@ import clsxm from "../lib/clsxm";
 export default function OurAchievement({
   setBg,
 }: {
-  setBg: React.Dispatch<React.SetStateAction<boolean>>;
+  setBg?: React.Dispatch<React.SetStateAction<boolean>>;
 }) {
   const ref = useRef(null);
   const isInView = useInView(ref);
@@ -81,8 +81,10 @@ export default function OurAchievement({
   );
 
   useEffect(() => {
-    if (isInView) setBg(false);
-    else setBg(true);
+    if (setBg) {
+      if (isInView) setBg(false);
+      else setBg(true);
+    }
   }, [isInView, setBg]);
 
   return (

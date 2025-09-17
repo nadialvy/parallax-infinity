@@ -1,7 +1,4 @@
 import { motion } from "motion/react";
-import React from "react";
-import Form from "./Form";
-import Footer from "./Footer";
 
 export default function HeroContact() {
   return (
@@ -51,8 +48,6 @@ export default function HeroContact() {
         </motion.p>
       </section>
       <img src="/images/contact.png" alt="assets" />
-      <Form />
-      <Footer />
     </>
   );
 }
