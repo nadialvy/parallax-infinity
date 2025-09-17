@@ -1,5 +1,5 @@
 import { motion, useScroll, useSpring, useTransform } from "motion/react";
-import React, { useRef } from "react";
+import { useRef } from "react";
 
 export default function CreativeProcess() {
   const ref = useRef(null);

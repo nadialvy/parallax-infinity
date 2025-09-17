@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { ListProject } from "../data/project-pages";
 import { Link } from "react-router-dom";
 import { AnimatePresence, motion } from "motion/react";
