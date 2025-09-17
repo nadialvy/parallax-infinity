@@ -6,8 +6,8 @@ export const OurWorksContent = [
     location: "LONDOK, UK",
     size: "320",
     type: "PRIVATE RESIDENCE",
-    imageDesktop: "/images/work/desktop/serenity-desktop.png",
-    image: "/images/work/serenity-mobile.png",
+    imageDesktop: "/images/work/desktop/serenity-desktop.webp",
+    image: "/images/work/serenity-mobile.webp",
   },
   {
     title: "Aurora Apartment    ",
@@ -16,8 +16,8 @@ export const OurWorksContent = [
     location: "Manchester, UK",
     size: "85",
     type: "Apartment",
-    imageDesktop: "/images/work/desktop/aurora-desktop.png",
-    image: "/images/work/aurora-mobile.png",
+    imageDesktop: "/images/work/desktop/aurora-desktop.webp",
+    image: "/images/work/aurora-mobile.webp",
   },
   {
     title: "Lumé Office",
@@ -26,8 +26,8 @@ export const OurWorksContent = [
     location: "Birmingham, UK",
     size: "540",
     type: "Commercial Office",
-    imageDesktop: "/images/work/desktop/lume-desktop.png",
-    image: "/images/work/lume-mobile.png",
+    imageDesktop: "/images/work/desktop/lume-desktop.webp",
+    image: "/images/work/lume-mobile.webp",
   },
   {
     title: "Elysian Villa",
@@ -36,8 +36,8 @@ export const OurWorksContent = [
     location: "Cotswolds, UK",
     size: "710",
     type: "Luxury Villa",
-    imageDesktop: "/images/work/desktop/elysian-desktop.png",
-    image: "/images/work/elysian-mobile.png",
+    imageDesktop: "/images/work/desktop/elysian-desktop.webp",
+    image: "/images/work/elysian-mobile.webp",
   },
   {
     title: "Noir Café",
@@ -46,7 +46,7 @@ export const OurWorksContent = [
     location: "Brighton, UK",
     size: "150",
     type: "Café & Retail",
-    imageDesktop: "/images/work/desktop/noir-desktop.png",
-    image: "/images/work/noir-mobile.png",
+    imageDesktop: "/images/work/desktop/noir-desktop.webp",
+    image: "/images/work/noir-mobile.webp",
   },
 ];

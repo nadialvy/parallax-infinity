@@ -2,8 +2,9 @@ import { motion, useScroll, useSpring, useTransform } from "motion/react";
 import { OurWorksContent } from "../data/our-works";
 import { useRef } from "react";
 import clsxm from "../lib/clsxm";
+import { clsx } from "clsx";
 
-export default function OurWorks() {
+export default function OurWorks({ bg }: { bg: boolean }) {
   //   const content = OurWorksContent[0];
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({
@@ -13,7 +14,7 @@ export default function OurWorks() {
 
   const snapProgress = useSpring(scrollYProgress, {
     stiffness: 60,
-    damping: 15,
+    damping: 50,
   });
 
   const x = useTransform(
@@ -25,7 +26,7 @@ export default function OurWorks() {
   return (
     <section
       ref={ref}
-      className=" relative"
+      className={clsx("relative", bg && "text-yellow-warm-50")}
       style={{
         height: `${OurWorksContent.length * 100}vh`,
       }}
@@ -51,7 +52,7 @@ export default function OurWorks() {
               <div className="px-4 lg:px-6 flex flex-col justify-between max-md:h-screen py-4 ">
                 {/* title description */}
                 <div className="max-lg:flex-col justify-start lg:justify-between items-start lg:flex-row flex">
-                  <h1 className="md:text-7xl max-lg:text-3xl text-yellow-warm-50 max-md:w-[50%] ">
+                  <h1 className="md:text-7xl max-lg:text-3xl max-md:w-[50%] ">
                     {content.title}
                   </h1>
 
@@ -62,19 +63,19 @@ export default function OurWorks() {
                     }}
                   />
 
-                  <p className="lg:w-[60%] xl:w-[50%] md:text-2xl max-md:text-lg text-yellow-warm-50 font-family-inter font-light max-md:mt-3 md:mt-0">
+                  <p className="lg:w-[60%] xl:w-[50%] md:text-2xl max-md:text-lg font-family-inter font-light max-md:mt-3 md:mt-0">
                     {content.description}
                   </p>
                 </div>
 
                 {/* content bawah */}
                 <div className="flex justify-between md:items-center mt-14 md:mt-32 max-md:flex-col items-start max-md:space-y-2 md:space-y-0 ">
-                  <h3 className="text-yellow-warm-50">
+                  <h3 className="">
                     <span className="font-bold">LOCATION : </span>
                     {content.location}
                   </h3>
 
-                  <h3 className="text-yellow-warm-50 flex space-x-1">
+                  <h3 className=" flex space-x-1">
                     <span className="font-bold">SIZE : </span>
                     <span className="flex items-start">
                       <span>{content.size}M</span>
@@ -82,7 +83,7 @@ export default function OurWorks() {
                     </span>
                   </h3>
 
-                  <h3 className="text-yellow-warm-50">
+                  <h3 className="">
                     <span className="font-bold">TYPE : </span>
                     {content.type}
                   </h3>

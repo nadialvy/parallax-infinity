@@ -12,6 +12,8 @@ import WhatsNew from "../containers/WhatsNew";
 import Form from "../containers/Form";
 import SmoothScrolling from "../components/SmoothScrolling";
 import Footer from "../containers/Footer";
+import OurAchievement from "../containers/OurAchievements";
+import CreativeProcess from "../containers/CreativeProcess";
 
 function Home() {
   const [background, setBackground] = useState(false);
@@ -28,8 +30,10 @@ function Home() {
         <Introduction />
         <AboutStudio />
         <CreativeWorks setBg={setBackground} />
-        <OurWorks />
+        <OurWorks bg={background} />
+        <OurAchievement setBg={setBackground} />
         <HeroCreativeProcess />
+        <CreativeProcess />
         <FAQ />
         <CommercialInterrior />
         <WhatsNew />
