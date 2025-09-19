@@ -44,45 +44,45 @@ export default function ParallaxGrid() {
   const sources = useMemo(
     () => [
       {
-        src: "work/desktop/aurora-desktop.png",
+        src: "/work/desktop/aurora-desktop.webp",
         caption:
           "Aurora <br>Creative Design Project <br>Modern Interface Design <br>2024",
       },
       {
-        src: "work/desktop/elysian-desktop.png",
+        src: "work/desktop/elysian-desktop.webp",
         caption:
           "Elysian <br>Brand Experience <br>Visual Identity System <br>2024",
       },
       {
-        src: "work/desktop/lume-desktop.png",
+        src: "work/desktop/lume-desktop.webp",
         caption:
           "Lume <br>Digital Experience <br>User Interface Design <br>2024",
       },
       {
-        src: "work/desktop/noir-desktop.png",
+        src: "work/desktop/noir-desktop.webp",
         caption: "Noir <br>Creative Process <br>Dark Theme Interface <br>2024",
       },
       {
-        src: "work/desktop/serenity-desktop.png",
+        src: "work/desktop/serenity-desktop.webp",
         caption:
           "Serenity <br>Minimal Design <br>Clean User Experience <br>2024",
       },
       {
-        src: "work/desktop/aurora-desktop.png",
+        src: "work/desktop/aurora-desktop.webp",
         caption: "Hero Image <br>Main Visual <br>Creative Direction <br>2024",
       },
       {
-        src: "work/desktop/elysian-desktop.png",
+        src: "work/desktop/elysian-desktop.webp",
         caption:
           "Introduction <br>About Our Studio <br>Creative Vision <br>2024",
       },
       {
-        src: "work/desktop/lume-desktop.png",
+        src: "work/desktop/lume-desktop.webp",
         caption:
           "Studio Space <br>Creative Environment <br>Workspace Design <br>2024",
       },
       {
-        src: "work/desktop/serenity-desktop.png",
+        src: "work/desktop/serenity-desktop.webp",
         caption:
           "Studio View <br>Team Collaboration <br>Creative Process <br>2024",
       },
